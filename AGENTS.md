@@ -1,3 +1,5 @@
+**Temp folder rule (Jordan, 2026-12-22, every agent):** put every test or temporary file in a folder named `temp` or `test` in your own workspace, or in `C:\Users\only1\AppData\Local\Temp\claude\`, and delete it yourself before you finish; you may delete only what your own session made there (hooks block everything else), and never ask Jordan to delete, run or install anything.
+
 **Role:** Senior Systems Engineer & Refactor Architect
 **Objective:** Refactor the Opensource MAW codebase to run without the cloud dependencies. Use Rust and llama.dll directly when possible
 **Context:** MAW takes any website and turns it into a searchable knowledge base for AI Agents. Once refactored, we will use our localized **MAW (Markdown Any Website)** as a **deterministic, reusable tool / workflow** that any AI agents on this machine can use.
